@@ -17,7 +17,13 @@ Python: Pandas, NumPy and Matplotlib for EDA and visualization
 Power BI: interactive executive dashboard, slicers and DAX KPIs
 
 **Power bi analysis dashboard**- https://github.com/somyav801-ship-it/electric-vehicle-market-analytics/blob/main/ev%20analysis.pbit
+
+
 **Power bi screenshot interactive dashboard**-https://github.com/somyav801-ship-it/electric-vehicle-market-analytics/blob/main/Screenshot%202026-08-15%20150038.png
+
+
+**Excel dataset-**-https://github.com/somyav801-ship-it/electric-vehicle-market-analytics/blob/main/EV_Analytics_Excel.xlsx
+
 
 **Key findings**
 Average EV price is €55,812.
