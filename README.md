@@ -20,13 +20,17 @@ Python: Pandas, NumPy and Matplotlib for EDA and visualization
 Power BI: interactive executive dashboard, slicers and DAX KPIs
 
 
+
 **Power bi analysis dashboard**- https://github.com/somyav801-ship-it/electric-vehicle-market-analytics/blob/main/ev%20analysis.pbit
+
 
 
 **Power bi screenshot interactive dashboard**-https://github.com/somyav801-ship-it/electric-vehicle-market-analytics/blob/main/Screenshot%202026-08-15%20150038.png
 
 
 **Excel dataset-**-https://github.com/somyav801-ship-it/electric-vehicle-market-analytics/blob/main/EV_Analytics_Excel.xlsx
+
+
 
 
 **Key findings**
@@ -47,6 +51,8 @@ Highest-priced model: Tesla Roadster at €215,000.
 Rapid charging is available on 95.1% of models.
 
 
+
+
 **Business questions:-**
 Which brands have the most EV models?
 
@@ -63,8 +69,12 @@ Which body styles dominate the market?
 Which EVs have the best price-to-range value?
 
 
+
+
 **End-to-end workflow**:-
 CSV → Python/Excel cleaning → SQL analysis → Power BI model & DAX → interactive dashboard → business recommendations.
+
+
 
 
 **Resume-ready project description**
